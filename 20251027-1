@@ -1,0 +1,25 @@
+#define ARRAY_LEN 20
+#define MAX_RAND_NUM 100
+
+#include <stdlib.h>
+#include <stdio.h>
+#include <time.h>
+
+int sortForInt (const void* a, const void* b)
+{
+  return *(int*)a - *(int*)b;
+}
+
+  int main(void)
+  {
+    int array[ATRRY_LEN];
+    int arrayLen = ATRRY_LEN;
+
+  for (int cnt = 0; cnt < arrayLen; cnt++)
+  {
+    array[cnt] = rand() % MAX_RAND_NUM + 1;
+    printf("%4d", array[cnt]);
+  }
+
+  return 0;
+  }
